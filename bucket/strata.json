@@ -1,12 +1,12 @@
 {
-    "version": "0.2.23",
+    "version": "0.2.24",
     "description": "Local AI, tuned to one model. Runs open-weight models on your own GPU.",
     "homepage": "https://github.com/Niko1221/Strata",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.23/Strata-0.2.23-windows-x64-setup.exe",
-            "hash": "5f620817dc4be0db6122697b2c1a0f08bbafcb52961cb17a5ba6634ca44d4240"
+            "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.24/Strata-0.2.24-windows-x64-setup.exe",
+            "hash": "a944aa9b775039f8fac02b82228a5f9fa6f7d3c9f5ba189bb8e1125fbeae8e5e"
         }
     },
     "installer": {
