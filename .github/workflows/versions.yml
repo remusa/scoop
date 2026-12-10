@@ -7,6 +7,12 @@ on:
     paths:
       - 'bucket/*.json'
   workflow_dispatch:
+  # Excavator pushes use GITHUB_TOKEN, which GitHub exempts from triggering
+  # push workflows - so versions.json only regenerated on human pushes and
+  # badges lagged (recomplauncher stuck at beta.69 while manifest was at
+  # 0.95.0-beta.1). A daily schedule bounds the lag to a day.
+  schedule:
+    - cron: '17 5 * * *'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
