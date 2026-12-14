@@ -1,12 +1,12 @@
 {
-    "version": "163.0b3",
+    "version": "163.0b4",
     "description": "Firefox Developer Edition",
     "homepage": "https://www.mozilla.org/firefox/developer/",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
             "url": "https://download.mozilla.org/?product=firefox-devedition-latest-ssl&os=win64&lang=en-US",
-            "hash": "6d354074979cc189a82e26f1e8390c51bce1e0bd5742bf60016c5bd5b2dedf8a"
+            "hash": "af72ca12d217b9171b3f17291d66d2d82df3eb863fc2c47044d8997530034606"
         }
     },
     "installer": {
