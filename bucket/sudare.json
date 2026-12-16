@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/remusa/sudare/releases/download/v0.1.0/sudare.exe",
+            "url": "https://github.com/remusa/sudare/releases/download/v0.2.0/sudare.exe",
             "hash": "3e5f7225b0820049a98c7778f177da1577f97ef64635003b01eafe5136da7dbc"
         }
     },
