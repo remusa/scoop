@@ -1,12 +1,12 @@
 {
-    "version": "0.5.0",
+    "version": "0.5.1",
     "description": "Lightweight system-tray display utility: resolution, refresh rate, scaling, HDR and DDC/CI brightness. Native GPU-rendered UI, no tray hijinks on display changes.",
     "homepage": "https://github.com/remusa/sudare",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/remusa/sudare/releases/download/v0.5.0/sudare.exe",
-            "hash": "5ad7c4fc2ad7708455ad1cc704daa8da2c8b130f46e36ee3457e9eb679dcb3b0"
+            "url": "https://github.com/remusa/sudare/releases/download/v0.5.1/sudare.exe",
+            "hash": "e493f45b4c171a85e39a29de0e2231543094066fa7fe3898bb28465d3f58f12f"
         }
     },
     "bin": "sudare.exe",
