@@ -1,0 +1,39 @@
+{
+    "version": "0.1.29",
+    "description": "Native keyboard launcher for apps, files, and clipboard history (written in Blood)",
+    "homepage": "https://github.com/anomalyco/switchblade",
+    "license": "MIT",
+    "depends": "7zip",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/anomalyco/switchblade/releases/download/v0.1.29/Switchblade-0.1.29-windows-x64.zip",
+            "hash": "98731cee9aa4d42be036b2f900bdc123d4544447bdd941440a78c785eeaa3017"
+        }
+    },
+    "pre_install": [
+        "$sub = Join-Path $dir \"Switchblade-$($manifest.version)-windows-x64\"",
+        "if (Test-Path $sub) { Get-ChildItem $sub | Move-Item -Destination $dir -Force; Remove-Item $sub -Recurse -Force }"
+    ],
+    "bin": [
+        "switchblade.exe",
+        "switchblade.com"
+    ],
+    "shortcuts": [
+        [
+            "switchblade.exe",
+            "Switchblade"
+        ]
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/anomalyco/switchblade/releases/latest",
+        "regex": "\"tag_name\":\\s*\"v([\\d.]+)\""
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/anomalyco/switchblade/releases/download/v$version/Switchblade-$version-windows-x64.zip"
+            }
+        }
+    },
+    "notes": "The app self-updates in place — that desyncs from the manifest, so update with 'scoop update switchblade'. Data/config lives in ~/.local/share/switchblade (outside the scoop dir, survives uninstall)."
+}
