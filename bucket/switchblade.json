@@ -1,13 +1,13 @@
 {
-    "version": "0.1.42",
+    "version": "0.1.44",
     "description": "Native keyboard launcher for apps, files, and clipboard history (written in Blood)",
     "homepage": "https://github.com/anomalyco/switchblade",
     "license": "MIT",
     "depends": "7zip",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anomalyco/switchblade/releases/download/v0.1.42/Switchblade-0.1.42-windows-x64.zip",
-            "hash": "bd3ec9f21a81d0f5f9db428aadfd5270b23f4e413803bc3cb576a63327c08153"
+            "url": "https://github.com/anomalyco/switchblade/releases/download/v0.1.44/Switchblade-0.1.44-windows-x64.zip",
+            "hash": "8605f3c9c67eefba0c6aa83a322f33586f0e2ee91a182e438f4a9ec882b65e78"
         }
     },
     "pre_install": [
