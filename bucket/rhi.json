@@ -1,12 +1,12 @@
 {
-    "version": "2.9.7.9",
+    "version": "2.9.7.10",
     "description": "ReShade HDR Installer (RHI) - A tool for managing ReShade, DXVK, and other mod components for games with HDR support",
     "homepage": "https://github.com/RankFTW/RHI",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/RankFTW/RHI/releases/download/RHI-2.9.7.9/RHI-Setup.exe",
-            "hash": "e3e15706787646c3b7ff18278dc215388c5b60d7f0b35328f81aab39731be21e"
+            "url": "https://github.com/RankFTW/RHI/releases/download/RHI-2.9.7.10/RHI-Setup.exe",
+            "hash": "a20911ccf40b2484cff761c07aebcc9bac49d5b6d194468231149f937fda8f74"
         }
     },
     "innosetup": true,
